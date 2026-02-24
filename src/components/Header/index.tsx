@@ -24,6 +24,24 @@ const Header: React.FC = () => {
             首页
           </span>
           <span
+            className={`nav-item ${isActive("/live") ? "active" : ""}`}
+            onClick={() => navigate("/live")}
+          >
+            直播
+          </span>
+          <span
+            className={`nav-item ${isActive("/media") ? "active" : ""}`}
+            onClick={() => navigate("/media")}
+          >
+            媒资库
+          </span>
+          <span
+            className={`nav-item ${isActive("/shop") ? "active" : ""}`}
+            onClick={() => navigate("/shop")}
+          >
+            商城
+          </span>
+          <span
             className={`nav-item ${isActive("/demo") ? "active" : ""}`}
             onClick={() => navigate("/demo")}
           >

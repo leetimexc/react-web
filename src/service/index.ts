@@ -1,9 +1,2 @@
-import http from "../utils/http";
-
-// Demo service - 示例服务
-export function getDemoData(): Promise<any> {
-  return http({
-    url: "/demo/list",
-    method: "get"
-  });
-}
+// 统一导出 API
+export { getDemoList, getDemoDetail, postDemoData } from "@/api/demo";

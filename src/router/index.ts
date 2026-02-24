@@ -46,6 +46,21 @@ const routeConfig: IRouteConfig = {
           name: "demo-page",
           path: "/demo",
           component: lazy(() => import("../page/demo/index"))
+        },
+        {
+          name: "live",
+          path: "/live",
+          component: lazy(() => import("../page/live/index"))
+        },
+        {
+          name: "media",
+          path: "/media",
+          component: lazy(() => import("../page/media/index"))
+        },
+        {
+          name: "shop",
+          path: "/shop",
+          component: lazy(() => import("../page/shop/index"))
         }
       ]
     },

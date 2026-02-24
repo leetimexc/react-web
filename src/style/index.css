@@ -219,3 +219,18 @@ body {
 .animate-spin {
   animation: spin 1s linear infinite;
 }
+
+/* ========== 竖屏时强制横屏显示 ========== */
+@media screen and (orientation: portrait) {
+  #root {
+    transform: rotate(90deg);
+    transform-origin: center center;
+    width: 100vh !important;
+    height: 100vw !important;
+    position: fixed;
+    top: 50% !important;
+    left: 50% !important;
+    margin-top: calc(-50vw) !important;
+    margin-left: calc(-50vh) !important;
+  }
+}
